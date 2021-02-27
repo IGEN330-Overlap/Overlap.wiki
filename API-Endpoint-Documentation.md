@@ -77,9 +77,10 @@ Returns:
 Use case:
 Make request with a groupCode, and the API will respond with an array of user objects which belong to the group. To use, replace ":groupCode" with the group code.
 
-Request JSON is not expected.
-
-
+Request parameter:
+```
+groupCode: String (code of the group in question)
+```
 Return:
 
 ```
@@ -90,10 +91,12 @@ Array of user objects. ([array])
 Use case:
 Request with userID parameter and API will return with an array of group objects which the user belong to. To use, replace ":userID" with the user ID of the user you want to find groups from. 
 
-Request JSON is not expected.
+Request Param:
+```
+userID: String (userID of the user in question)
+```
 
 Return:
-
 ```
 Array of group objects. ([array])
 ```
