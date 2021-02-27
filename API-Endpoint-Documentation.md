@@ -1,11 +1,11 @@
 # API Endpoint Documentation:
 ### POST: /users/login
 Use case:
-After successful authentication using our landing page, make request to backend to create user object in database. The API will check if the user already exists in the database, and only add a user object entry in the case where there is no user.
+After successful authentication using our landing page, make request to backend to create user object in database. The API will check if the user already exists in the database, and only add a user object entry in the case where there is no user. Request body requires the refresh token taken from the SpotifyAPI after user authentication. 
 
 Expected request JSON:
 ```
-refreshToken: The SpotifyAPI refresh token of the user after user authentication. (string)
+{refreshToken: string}
 ```
 
 Returns:
