@@ -21,8 +21,10 @@ Consume endpoint for group creation, and use groupCode return to redirect to gro
 
 Expected request JSON:
 ```
+{
 name: Name of the group to be created. (string)
 spotifyID: ID of the user creating the group who will be tagged as the group leader. (string)
+}
 ```
 
 Returns:
