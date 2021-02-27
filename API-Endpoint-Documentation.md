@@ -45,13 +45,15 @@ Consume endpoint for group joining, and use groupCode return to redirect to grou
 
 Expected request JSON:
 ```
-groupCode: Code of the group user is attempting to join. (string)
-spotifyID: ID of the user joining the group. (string)
+{    
+    groupCode: Code of the group user is attempting to join. (string)
+    spotifyID: ID of the user joining the group. (string)
+}
 ```
 
 Returns:
 ```
-status: 200 (Okay) or 404 (Not found) (status)
+{status: 200 (Okay) or 404 (Not found) (status)}
 ```
 
 ### POST: /groups/leave
@@ -60,21 +62,23 @@ Consume endpoint for group leaving, and use groupCode return to redirect to grou
 
 Expected request body:
 ```
-groupCode: Code of the group user is attempting to leave. (string)
-spotifyID: ID of the user leaving the group. (string)
+{
+    groupCode: Code of the group the user is attempting to leave. (string)
+    spotifyID: ID of the user leaving the group. (string)
+}
 ```
 
 Returns:
 ```
-status: 200 (Okay) or 404 (Not found) (status)
+{status: 200 (Okay) or 404 (Not found) (status)}
 ```
-
 
 ### GET: /groups/:groupCode/users
 Use case:
 Make request with a groupCode, and the API will respond with an array of user objects which belong to the group. To use, replace ":groupCode" with the group code.
 
 Request JSON is not expected.
+
 
 Return:
 
