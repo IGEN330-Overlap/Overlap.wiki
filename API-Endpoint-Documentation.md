@@ -10,9 +10,16 @@ Expected request JSON:
 
 Returns:
 ```
-spotifyID: Unique Spotify ID of the user, which will be used afterwards for most endpoint consumption for our API. (string)
-
--> Also returns display name, profile_pic url, etc. which will be useful for user display within groups, and also user profile display.
+{
+  userID: String (Users unique SpotifyID),
+  refreshToken: String (Users refresh token),
+  name: String (Users display name from Spotify),
+  imageURL: (URL of the users image profile,
+  email: data.body.email,
+  musicalProfile: [Number] Array characterizing the avg of each musical attribute,
+  topTracks: [Tracks] Array with all the top tracks and their features,
+  topArtists: [Artists] Array with all the top artists and the relevant info,
+}
 ```
 
 ### POST: /groups/create
