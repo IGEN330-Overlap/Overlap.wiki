@@ -1,3 +1,6 @@
+# MONGO DB
+We used MongoDB to store our data. If you have trouble accessing, finding or traversing, the DB then message Brendan or Kevin for help. This can be used to help in testing and other things to verify endpoints work.
+
 # Data formatting
 
 ### MongoDB "User"
