@@ -100,3 +100,11 @@ Return:
 ```
 Array of group objects. ([array])
 ```
+
+### GET: /users/:id/user
+Use case: get a user object (our version) given their Spotify ID
+
+Request Param:
+```
+id: String (userID of the user in question)
+```
