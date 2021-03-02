@@ -1,7 +1,7 @@
 # Endpoint
 
-### POST: build the playlist
-Used as the functional generate playlist endpoint. Collects the user data from everyone in the group.
+### POST: /groups/build/playlist
+Endpoint used to generate a playlist. Collects the user data from everyone in the group.
 ```
 Request Body: 
 { 
