@@ -15,3 +15,7 @@ Request Body:
 
 
 ### GET: Get playlist for displaying
+
+// Create plalist Post generate playlist 
+// Add plyalist to Spotify 
+// get group playlist
