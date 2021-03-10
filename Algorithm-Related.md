@@ -1,13 +1,15 @@
 # Endpoint
 
 ### POST: /groups/build/playlist
-Endpoint used to generate a playlist. Collects the user data from everyone in the group.
+Endpoint used to generate a playlist. Collects the user data from everyone in the group. Pass all the user ids that should be used for the playlist.
+RefreshToken is not needed right now
 ```
 Request Body: 
 { 
   groupCode: String, 
-  userID: String, 
-  refreshToken: String
+  userID: [String], 
+  refreshToken: String,
+  playlistName: String
 }
 ```
 
