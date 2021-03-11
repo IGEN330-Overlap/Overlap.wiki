@@ -13,11 +13,21 @@ Request Body:
 }
 ```
 
-### POST: Save playlist to spotify
+### POST: /groups/AddToSpotify
+Endpoint used to add a previously generated playlist to the users Spotify. Request body below. Someone correct me if I'm using the right request too.
+Note that the playlistID is the corresponding objectID in mongoDB. the prop name in mongoDB is "_id". It responds with message successful and the corresponding spotifyPlaylistID which can be used to find the playlist doing:
+"https://open.spotify.com/playlist/<playlistID>"
+```
+{
+   playlistID: String,
+   refreshToken: String,
+   groupCode: String
+}
+```
 
 
 ### GET: Get playlist for displaying
 
-// Create plalist Post generate playlist 
+// Create playlist Post generate playlist 
 // Add plyalist to Spotify 
 // get group playlist
