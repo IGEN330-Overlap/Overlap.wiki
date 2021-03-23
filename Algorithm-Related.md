@@ -1,8 +1,7 @@
 # Endpoint
 
-### POST: /groups/build/playlist
+### POST: /groups/generatePlaylist
 Endpoint used to generate a playlist. Collects the user data from everyone in the group. Pass all the user ids that should be used for the playlist.
-RefreshToken is not needed right now
 ```
 Request Body: 
 { 
@@ -26,7 +25,18 @@ Note that the playlistID is the corresponding objectID in mongoDB. the prop name
 ```
 
 
-### GET: Get playlist for displaying
+### POST: /groups/generateMoodsPlaylist 
+Generate groups mood based playlist. Must select between the four options ("sad" "chill" "party" "happy"). note that party is the only half well implemented mood really I think.
+```
+{ 
+  groupCode: String, 
+  userID: [String], 
+  refreshToken: String,
+  playlistName: String,
+  selectedMood: String
+}
+```
+
 
 // Create playlist Post generate playlist 
 // Add plyalist to Spotify 
