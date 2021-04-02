@@ -91,7 +91,7 @@ Array of user objects. ([array])
 Use case:
 Request with userID parameter and API will return with an array of group objects which the user belong to. To use, replace ":userID" with the user ID of the user you want to find groups from. 
 
-Request Param:
+Request body:
 ```
 userID: String (userID of the user in question)
 ```
@@ -99,4 +99,24 @@ userID: String (userID of the user in question)
 Return:
 ```
 Array of group objects. ([array])
+```
+
+### POST: /groups/deletePlaylist
+Use to delete a playlist from the group on our DB
+Expected request body:
+```
+{
+   groupCode: String,
+   playlistID: String
+}
+```
+
+### POST: /groups/changeGroupName
+Used to change a groups name
+Expected request body:
+```
+{
+   newGroupName: String,
+   groupCode: String
+}
 ```
